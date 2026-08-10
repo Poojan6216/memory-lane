@@ -16,7 +16,7 @@ cryptography==44.0.0
 cycler==0.12.1
 debugpy==1.8.5
 decorator==4.4.2
-Django==5.1.4
+Django==5.2.16
 django-environ==0.11.2
 django-sass-processor==1.4.1
 django-storages==1.14.4
